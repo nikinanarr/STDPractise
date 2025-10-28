@@ -20,3 +20,6 @@ square.perimeter(a) — периметр квадрата; пример: square.
 Документация
 API: docs/API.md
 История изменений: CHANGELOG.md
+
+---
+Примечание: изменение для Pull Request (ЛР2).
